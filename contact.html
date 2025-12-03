@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - CHABBI Sami</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="nav-header">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">CHABBI Sami</a>
+            <button class="mobile-menu-btn" aria-label="Menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 12h18M3 6h18M3 18h18" />
+                </svg>
+            </button>
+            <nav class="nav-links">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="timeline.html" class="nav-link">Expériences</a>
+                <a href="about.html" class="nav-link">À propos</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+                <!--<a href="circle.html" class="nav-link">Compétences (Graph)</a> -->
+            </nav>
+        </div>
+    </header>
+
+    <main class="container contact-main">
+        <div class="grid contact-grid">
+            <div class="fade-in-up">
+                <h1 class="contact-title">Contactez-moi</h1>
+                <p class="contact-intro">
+                    Vous avez un projet, une opportunité ou simplement envie d'échanger ? N'hésitez pas à me contacter.
+                </p>
+
+                <div class="contact-item">
+                    <h3 class="contact-label">
+                        Email</h3>
+                    <a href="mailto:sami.chabbi.42@gmail.com" class="contact-link">contact@samichabbi.com</a>
+                </div>
+
+                <div class="contact-item">
+                    <h3 class="contact-label">
+                        Téléphone</h3>
+                    <a href="tel:+33644882970" class="contact-link">+33 6 44 88 29 70</a>
+                </div>
+
+                <div class="contact-item-last">
+                    
+                    <h3 class="contact-label">
+                        Réseaux</h3>
+                    <a href="https://www.linkedin.com/in/sami-chabbi-976750222/" class="contact-link-margin">LinkedIn</a>
+                    <a href="https://github.com/SamiChabbi" class="contact-link">GitHub</a>
+                </div>
+
+                <a href="assets/cv.pdf" class="btn btn-secondary">Télécharger mon CV (PDF)</a>
+            </div>
+
+            <div class="card fade-in-up delay-200">
+                <form>
+                    <div class="form-group">
+                        <label class="form-label" for="name">Nom</label>
+                        <input type="text" id="name" class="form-input" placeholder="Votre nom">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="email">Email</label>
+                        <input type="email" id="email" class="form-input" placeholder="votre@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="message">Message</label>
+                        <textarea id="message" class="form-textarea" rows="5" placeholder="Votre message..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full-width">Envoyer</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+
+</html>

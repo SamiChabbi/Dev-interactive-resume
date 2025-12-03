@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHABBI Sami - Ingénieur Fullstack & Product Owner</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="nav-header">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">CHABBI Sami</a>
+            <button class="mobile-menu-btn" aria-label="Menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 12h18M3 6h18M3 18h18" />
+                </svg>
+            </button>
+            <nav class="nav-links">
+                <a href="index.html" class="nav-link active">Accueil</a>
+                <a href="timeline.html" class="nav-link">Expériences</a>
+                <a href="about.html" class="nav-link">À propos</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <!--<a href="circle.html" class="nav-link">Compétences (Graph)</a> -->
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section id="hero" class="container">
+            <div class="grid hero-grid">
+                <!-- Left Column: Avatar -->
+                <div class="hero-image zoom-in">
+                    <div class="hover-glow avatar-circle">
+                        <img src="assets/images/avatar.png" alt="Avatar" class="avatar-img" />
+
+                    </div>
+                </div>
+
+                <!-- Right Column: Text -->
+                <div class="hero-content stagger-children delay-200">
+                    <h1 class="poetic-entry hero-title">
+                        CHABBI Sami
+                    </h1>
+                    <h2 class="poetic-entry hero-subtitle">
+                        Ingénieur Fullstack & Product Owner
+                    </h2>
+                    <p class="poetic-entry hero-description">
+                        Développeur et coordinateur de projets, créateur d’interfaces modernes et interactives
+                        pour transformer les besoins métiers en solutions concrètes.
+                    </p>
+
+                    <div class="flex poetic-entry hero-buttons">
+                        <a href="contact.html" class="btn btn-primary hover-lift">Me contacter</a>
+                        <a href="#skills" class="btn btn-secondary hover-lift">Voir mes compétences</a>
+                    </div>
+
+                    <!-- Skill Anchors -->
+                    <div class="flex poetic-entry skill-tags">
+                        <a href="#frontend" class="btn btn-secondary hover-lift skill-tag">Front-end</a>
+                        <a href="#backend" class="btn btn-secondary hover-lift skill-tag">Back-end</a>
+                        <a href="#datascience" class="btn btn-secondary hover-lift skill-tag">Data Science</a>
+                        <a href="#devops" class="btn btn-secondary hover-lift skill-tag">DevOps</a>
+                        <a href="#po" class="btn btn-secondary hover-lift skill-tag">Product Owner</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS SECTIONS -->
+        <div id="skills">
+            <!-- Front-end -->
+            <section id="frontend" class="bg-secondary section-full-height">
+                <div class="container">
+                    <div class="grid split-grid">
+                        <div class="stagger-children">
+                            <h3 class="section-title">Front-end /
+                                Intégration</h3>
+                            <p class="section-description">
+                                Conception d’interfaces modernes et interactives, implémentation de composants
+                                dynamiques, intégration pixel-perfect.
+                            </p>
+                            <ul class="tech-list">
+                                <li><strong>Technologies:</strong> HTML, CSS, JavaScript, React, React Native</li>
+                                <li><strong>Point fort:</strong> Transformer des maquettes en interfaces fiables et
+                                    fluides.</li>
+                            </ul>
+                            <h4 class="projects-title">
+                                Projets clés:</h4>
+                            <ul class="projects-list">
+                                <li><strong>Connect:</strong> interfaces critiques pour les urgences médicales</li>
+                                <li><strong>Jamify:</strong> plateforme web de mise en relation artistes/organisateurs
+                                </li>
+                                <li><strong>CGOS:</strong> interfaces professionnelles internes</li>
+                            </ul>
+                        </div>
+                        <div class="zoom-in delay-200 center-flex">
+                            <div class="card hover-glow skill-card">
+
+                                <img src="assets/images/front-ex-2.jpg" alt="Avatar" class="avatar-img" />
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="next-section-btn">
+                        <a href="#backend" class="btn btn-secondary hover-lift">Compétence suivante ↓</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Back-end -->
+            <section id="backend" class="section-full-height">
+                <div class="container">
+                    <div class="grid split-grid">
+                        <div class="stagger-children delay-200" style="order: 2;">
+                            <!-- Image on right for variety, or swap order in grid -->
+                            <h3 class="section-title">Back-end</h3>
+                            <p class="section-description">
+                                Développement d’API, gestion sécurité, conception BDD relationnelles et NoSQL,
+                                intégration front-back.
+                            </p>
+                            <ul class="tech-list">
+                                <li><strong>Technologies:</strong> Node.js, Django, Spring Boot, MySQL, MongoDB</li>
+                                <li><strong>Point fort:</strong> Vision d’ingénierie complète, articulation front-end,
+                                    back-end et besoins produits.</li>
+                            </ul>
+                            <h4 class="projects-title">
+                                Projets clés:</h4>
+                            <ul class="projects-list">
+                                <li><strong>Connect:</strong> backend hybride Django + Node.js</li>
+                                <li><strong>Jamify:</strong> backend événementiel Node.js</li>
+                                <li><strong>CGOS:</strong> services internes administratifs Spring Boot</li>
+                            </ul>
+                        </div>
+                        <div class="zoom-in center-flex" style="order: 1;">
+                            <div class="card hover-glow skill-card">
+
+                                <img src="assets/images/backendexemple.jpg" alt="Avatar" class="avatar-img" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="next-section-btn">
+                        <a href="#datascience" class="btn btn-secondary hover-lift">Compétence suivante ↓</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Data Science -->
+            <section id="datascience" class="bg-secondary section-full-height">
+                <div class="container">
+                    <div class="grid split-grid">
+                        <div class="stagger-children">
+                            <h3 class="section-title">Data Science
+                            </h3>
+                            <p class="section-description">
+                                Création et manipulation de modèles IA, génération de données synthétiques, analyse de
+                                données sensibles.
+                            </p>
+                            <ul class="tech-list">
+                                <li><strong>Technologies:</strong> Python, TensorFlow, Keras</li>
+                                <li><strong>Point fort:</strong> Vulgarisation concepts avancés et lien data-produit.
+                                </li>
+                            </ul>
+                            <h4 class="projects-title">
+                                Projets clés:</h4>
+                            <ul class="projects-list">
+                                <li><strong>BPCE:</strong> recherche appliquée sur anonymisation et génération de
+                                    données synthétiques</li>
+                            </ul>
+                        </div>
+                        <div class="zoom-in delay-200 center-flex">
+                            <div class="card hover-glow skill-card">
+
+                                <img src="assets/images/datascience.jpg" alt="Avatar" class="avatar-img" />
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="next-section-btn">
+                        <a href="#devops" class="btn btn-secondary hover-lift">Compétence suivante ↓</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- DevOps -->
+            <section id="devops" class="section-full-height">
+                <div class="container">
+                    <div class="grid split-grid">
+                        <div class="stagger-children delay-200" style="order: 2;">
+                            <h3 class="section-title">DevOps</h3>
+                            <p class="section-description">
+                                Environnements reproductibles, orchestration, CI/CD, livraison fluide.
+                            </p>
+                            <ul class="tech-list">
+                                <li><strong>Technologies:</strong> Docker, Docker Compose, Git</li>
+                                <li><strong>Point fort:</strong> Méthode fiable, propre, industrialisée.</li>
+                            </ul>
+                            <h4 class="projects-title">
+                                Projets clés:</h4>
+                            <ul class="projects-list">
+                                <li>CGOS, Connect, Jamify, BPCE</li>
+                            </ul>
+                        </div>
+                        <div class="zoom-in center-flex" style="order: 1;">
+                            <div class="card hover-glow skill-card">
+
+                                <img src="assets/images/devops.jpg" alt="Avatar" class="avatar-img" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="next-section-btn">
+                        <a href="#po" class="btn btn-secondary hover-lift">Compétence suivante ↓</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Product Owner -->
+            <section id="po" class="bg-secondary section-full-height">
+                <div class="container">
+                    <div class="grid split-grid">
+                        <div class="stagger-children">
+                            <h3 class="section-title">Product Owner
+                            </h3>
+                            <p class="section-description">
+                                Écoute besoins métiers, transformation en spécifications techniques, priorisation
+                                backlog, coordination équipe-client.
+                            </p>
+                            <ul class="tech-list">
+                                <li><strong>Compétences:</strong> Backlog, Roadmap, Coordination client</li>
+                                <li><strong>Point fort:</strong> Double profil ingénieur + PO, capable de lier technique
+                                    et produit.</li>
+                            </ul>
+                            <h4 class="projects-title">
+                                Projets clés:</h4>
+                            <ul class="projects-list">
+                                <li><strong>Connect:</strong> coordination avec radiologues</li>
+                                <li><strong>Jamify:</strong> cadrage plateforme et fonctionnalités clés</li>
+                            </ul>
+                        </div>
+                        <div class="zoom-in delay-200 center-flex">
+                            <div class="card hover-glow skill-card">
+
+                                <img src="assets/images/PO.jpg" alt="Avatar"
+                                    style="width: 100%; height: 100%; object-fit: cover" />
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="next-section-btn">
+                        <a href="timeline.html" class="btn btn-primary hover-lift">Voir mon parcours</a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2025 CHABBI Sami. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expériences - CHABBI Sami</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/timeline.css">
+</head>
+
+<body>
+    <header class="nav-header">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">CHABBI Sami</a>
+            <button class="mobile-menu-btn" aria-label="Menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 12h18M3 6h18M3 18h18" />
+                </svg>
+            </button>
+            <nav class="nav-links">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="timeline.html" class="nav-link active">Expériences</a>
+                <a href="about.html" class="nav-link">À propos</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <!--<a href="circle.html" class="nav-link">Compétences (Graph)</a> -->
+            </nav>
+        </div>
+    </header>
+
+    <main class="container main-content">
+        <h1 class="page-title">Mon Parcours
+        </h1>
+
+        <div class="timeline">
+            <!-- CGOS -->
+            <div class="timeline-item poetic-entry">
+                <div class="timeline-content hover-glow stagger-children">
+                    <span class="timeline-date">2024
+                        – 2025</span>
+                    <h3 class="timeline-role">Ingénieur Fullstack</h3>
+                    <h4 class="timeline-company">CGOS</h4>
+                    <p class="timeline-desc">Développement et maintenance d'applications internes pour optimiser la
+                        gestion des services sociaux et administratifs du CGOS, en garantissant une
+                        expérience utilisateur fluide et une intégration efficace avec les systèmes existants..</p>
+                    <ul class="timeline-tags">
+                        <li>Spring Boot, React, TypeScript, MySQL, Docker</li>
+                        <li>Optimisation des processus sociaux et administratifs</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- BPCE -->
+            <div class="timeline-item poetic-entry delay-200">
+                <div class="timeline-content hover-glow stagger-children">
+                    <span class="timeline-date">2022
+                        – 2023</span>
+                    <h3 class="timeline-role">Stagiaire Data Science</h3>
+                    <h4 class="timeline-company">BPCE Group</h4>
+                    <p class="timeline-desc">Etude de la génération de données synthétiques pour évaluer le potentiel de
+                        la technologie à anonymiser un jeu de données tout en préservant son intérêt
+                        statistique.
+                    </p>
+                    <ul class="timeline-tags">
+                        <li>Python, TensorFlow, MySQL, Docker</li>
+                        <li>Analyse de données sensibles et R&D appliquée</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Connect -->
+            <div class="timeline-item poetic-entry">
+                <div class="timeline-content hover-glow stagger-children">
+                    <span class="timeline-date">2020
+                        – 2021</span>
+                    <h3 class="timeline-role">Ingénieur Fullstack / Co-fondateur</h3>
+                    <h4 class="timeline-company">Connect</h4>
+                    <p class="timeline-desc">Travail en collaboration directe avec des radiologues sur la création d'une
+                        application visant à optimiser les soins d'urgence en cas de traumatisme crânien.
+                    </p>
+                    <ul class="timeline-tags">
+                        <li>React, React Native, Django, Node.js, Docker</li>
+                        <li>Cadrage besoins, validation fonctionnelle</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Jamify -->
+            <div class="timeline-item poetic-entry delay-200">
+                <div class="timeline-content hover-glow stagger-children">
+                    <span class="timeline-date">2019
+                        – 2020</span>
+                    <h3 class="timeline-role">Ingénieur Fullstack / Co-fondateur</h3>
+                    <h4 class="timeline-company">Jamify</h4>
+                    <p class="timeline-desc">Création d'une application web permettant aux organisateurs de concerts de
+                        trouver les artistes dont ils ont besoin en fonction de leur genre musical préféré tout en
+                        faisant correspondre les disponibilités des artistes
+                    </p>
+                    <ul class="timeline-tags">
+                        <li>React, Node.js, Docker</li>
+                        <li>Roadmap, UX initiale, coordination</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Ecole 42 -->
+            <div class="timeline-item poetic-entry">
+                <div class="timeline-content hover-glow stagger-children">
+                    <span class="timeline-date">2018
+                        – 2021</span>
+                    <h3 class="timeline-role">Formation Architecture Numérique</h3>
+                    <h4 class="timeline-company">École 42</h4>
+                    <p class="timeline-desc">Spécialisation en algorithmique et en science des données, avec un fort accent sur
+                        l'application pratique.
+                        Engagement dans des projets professionnels pratiques en tant que partie intégrante du
+                        programme, favorisant les compétences du monde réel et l'expérience de l'industrie.
+                    </p>
+                    <ul class="timeline-tags">
+                        <li>Développement autonomie et raisonnement d’ingénieur</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="timeline-nav">
+            <a href="about.html" class="btn btn-primary hover-lift">En savoir plus sur moi →</a>
+        </div>
+
+        <!-- Floating Scroll Button -->
+        <button id="timeline-scroll-btn" class="btn-floating fade-in-up delay-500" aria-label="Faire défiler">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M7 13l5 5 5-5M7 6l5 5 5-5" />
+            </svg>
+        </button>
+    </main>
+
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+
+</html>

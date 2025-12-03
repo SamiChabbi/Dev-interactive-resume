@@ -1,0 +1,130 @@
+/* Layout Utilities */
+
+.container {
+    width: 100%;
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 var(--spacing-lg);
+}
+
+.grid {
+    display: grid;
+    gap: var(--spacing-lg);
+}
+
+.flex {
+    display: flex;
+}
+
+.flex-col {
+    flex-direction: column;
+}
+
+.items-center {
+    align-items: center;
+}
+
+.justify-between {
+    justify-content: space-between;
+}
+
+.justify-center {
+    justify-content: center;
+}
+
+/* Section Layouts */
+section {
+    padding: var(--spacing-xxl) 0;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 768px) {
+    :root {
+        --font-size-h1: 2.5rem;
+        --font-size-h2: 2rem;
+        --spacing-xxl: 64px;
+    }
+
+    .container {
+        padding: 0 var(--spacing-md);
+    }
+}
+
+/* New Layout Utilities */
+.main-content {
+    padding-top: calc(var(--header-height) + var(--spacing-xl));
+}
+
+.hero-grid {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    align-items: center;
+    min-height: 100vh;
+    /* Full viewport height */
+    padding-top: var(--header-height);
+    /* Push down from header */
+    display: flex;
+    /* Ensure flex behavior for centering if grid falls back or for alignment */
+    flex-direction: column;
+    justify-content: center;
+}
+
+@media (min-width: 769px) {
+    .hero-grid {
+        display: grid;
+        align-content: center;
+        /* Center vertically in grid */
+    }
+}
+
+.split-grid {
+    grid-template-columns: 1fr;
+    /* Default to stack (mobile first approach or just override) */
+    gap: var(--spacing-xl);
+}
+
+@media (min-width: 769px) {
+    .split-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.section-full-height {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.center-flex {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.about-main {
+    padding-top: calc(var(--header-height) + var(--spacing-xl));
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+}
+
+.about-grid {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--spacing-xl);
+    align-items: center;
+}
+
+.contact-main {
+    padding-top: calc(var(--header-height) + var(--spacing-xl));
+}
+
+.contact-grid {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--spacing-xl);
+}
+
+.circle-main {
+    padding-top: calc(var(--header-height) + var(--spacing-xl));
+    text-align: center;
+}

@@ -1,0 +1,157 @@
+/* Animations */
+
+/* Fade In Up */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in-up {
+    opacity: 0;
+    /* Initially hidden */
+    animation-fill-mode: forwards;
+    /* Stays visible after animation */
+}
+
+.fade-in-up.visible {
+    animation: fadeInUp var(--transition-slow) forwards;
+}
+
+/* Stagger delays */
+.delay-100 {
+    animation-delay: 100ms;
+}
+
+.delay-200 {
+    animation-delay: 200ms;
+}
+
+.delay-300 {
+    animation-delay: 300ms;
+}
+
+.delay-400 {
+    animation-delay: 400ms;
+}
+
+.delay-500 {
+    animation-delay: 500ms;
+}
+
+/* Timeline Animations */
+@keyframes slideInLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideInRight {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.slide-in-left.visible {
+    animation: slideInLeft var(--transition-slow) forwards;
+}
+
+.slide-in-right.visible {
+    animation: slideInRight var(--transition-slow) forwards;
+}
+
+/* New Advanced Animations */
+
+/* Zoom In */
+@keyframes zoomIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.zoom-in {
+    opacity: 0;
+    animation-fill-mode: forwards;
+}
+
+.zoom-in.visible {
+    animation: zoomIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Poetic Entry (Subtle slide + fade) */
+@keyframes poeticEntry {
+    from {
+        opacity: 0;
+        transform: translateY(15px) rotate(1deg);
+        filter: blur(4px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) rotate(0deg);
+        filter: blur(0);
+    }
+}
+
+.poetic-entry {
+    opacity: 0;
+    animation-fill-mode: forwards;
+}
+
+.poetic-entry.visible {
+    animation: poeticEntry 1s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+
+/* Staggered Children Helper */
+.stagger-children>* {
+    opacity: 0;
+}
+
+.stagger-children.visible>* {
+    animation: poeticEntry 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+
+/* Dynamic delays will be set by JS, but here are some defaults */
+.stagger-children.visible>*:nth-child(1) {
+    animation-delay: 100ms;
+}
+
+.stagger-children.visible>*:nth-child(2) {
+    animation-delay: 200ms;
+}
+
+.stagger-children.visible>*:nth-child(3) {
+    animation-delay: 300ms;
+}
+
+.stagger-children.visible>*:nth-child(4) {
+    animation-delay: 400ms;
+}
+
+.stagger-children.visible>*:nth-child(5) {
+    animation-delay: 500ms;
+}
